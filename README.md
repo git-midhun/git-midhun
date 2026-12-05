@@ -1,6 +1,6 @@
 # Hi, I’m Midhun G
 
-I’m a BSc Mathematics graduate in Ernakulam, Kerala, looking for an entry-level Data Analyst role.
+I’m a BSc Mathematics graduate in trivandrum, Kerala, looking for an entry-level Data Analyst role.
 
 ## Background
 
