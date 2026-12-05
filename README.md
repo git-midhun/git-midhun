@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I’m Midhun G
 
-<!--
-**git-midhun/git-midhun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a BSc Mathematics graduate in Ernakulam, Kerala, looking for an entry-level Data Analyst role.
 
-Here are some ideas to get you started:
+## Background
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Data science internship:** Practised Python, SQL and exploratory data analysis at Luminar Technolab.
+- **PG operations:** My experience supervising shared accommodation sparked my interest in reporting on occupancy, rent collection and day-to-day operations.
+
+## Skills
+
+- **SQL:** Filtering, joins and aggregations
+- **Python:** Data cleaning, exploration and visualization
+- **Reporting:** Summarizing findings in charts and plain language
